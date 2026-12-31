@@ -1,0 +1,1 @@
+{"id":"normalize-name","version":"1.0.0","language":"python","prompt":"Normalize leading, trailing and repeated whitespace in a name to single spaces. Empty or whitespace-only names return the empty string. Preserve existing non-whitespace characters and case. Change only names.py.","editable_paths":["names.py"]}

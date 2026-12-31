@@ -1,0 +1,1 @@
+{"id":"mean","version":"1.0.0","language":"python","prompt":"Fix mean_value so it returns the arithmetic mean for a nonempty sequence of real numbers, including negative values and zero. An empty list must raise ValueError. Do not change the function signature or other files.","editable_paths":["stats.py"]}

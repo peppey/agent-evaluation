@@ -1,0 +1,6 @@
+{
+  "arms": [
+    {"name": "single", "adapter": "manual", "model": "choose-same-model", "roles": ["developer"]},
+    {"name": "team", "adapter": "manual", "model": "choose-same-model", "roles": ["lead", "developer", "tester", "reviewer"]}
+  ]
+}

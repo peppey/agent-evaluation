@@ -1,0 +1,70 @@
+[
+  {
+    "id": "swe-bench-lite",
+    "kind": "source",
+    "title": "SWE-bench Lite",
+    "url": "https://www.swebench.com/lite",
+    "languages": [
+      "python"
+    ],
+    "technologies": [],
+    "description": "Real Python repository issue tasks; select/import independently."
+  },
+  {
+    "id": "swe-bench-live",
+    "kind": "source",
+    "title": "SWE-bench-Live / MultiLang",
+    "url": "https://github.com/microsoft/SWE-bench-Live",
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "java",
+      "go",
+      "rust",
+      "cpp",
+      "c",
+      "csharp"
+    ],
+    "technologies": [],
+    "description": "Fresh real repository issues and custom task curation; verify language subset and setup."
+  },
+  {
+    "id": "aider-polyglot",
+    "kind": "source",
+    "title": "Aider Polyglot",
+    "url": "https://github.com/Aider-AI/polyglot-benchmark",
+    "languages": [
+      "python",
+      "javascript",
+      "java",
+      "go",
+      "rust",
+      "cpp"
+    ],
+    "technologies": [],
+    "description": "Exercism coding exercises in multiple languages."
+  },
+  {
+    "id": "normalize-name",
+    "kind": "scenario",
+    "title": "Normalize a name",
+    "url": "scenarios/normalize-name",
+    "languages": [
+      "python"
+    ],
+    "technologies": [],
+    "description": "Bundled synthetic bug fix."
+  },
+  {
+    "id": "mean",
+    "kind": "scenario",
+    "title": "Mean of numbers",
+    "url": "scenarios/mean",
+    "languages": [
+      "python"
+    ],
+    "technologies": [],
+    "description": "Bundled synthetic edge case."
+  }
+]
